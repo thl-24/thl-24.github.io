@@ -1,0 +1,22 @@
+{
+  "name": "Aroi Thai lessons",
+  "short_name": "Aroi",
+  "description": "Learn the Thai script and its sounds, then order street food in Thai.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#62d2c6",
+  "theme_color": "#62d2c6",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
